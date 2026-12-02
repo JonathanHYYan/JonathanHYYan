@@ -1,10 +1,10 @@
 ### Hi there, I'm Jon/John/Jonathan - [My CV Website][website] 👋 
 
-## I'm a Front End Developer!!
+## I'm a Frontstack Developer!!
 
-- 🤓 Full stack with a focus on frontend!
 - 👯 I’m interested in job offers in relation to React
 - 💪 Fun fact: I love to powerlift and read but not at the same time
+- 🤓 Recently picked up bouldering!
 
 ### Connect with me:
 
